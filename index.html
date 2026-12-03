@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdurrab Ansari Interiors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, quiet and premium: a studio monograph a Dubai fit-out director flips through
+   IDEA the bound project book a studio leaves on the client's table: plates, captions, a drawing set at the back
+   PICTURE a full-bleed triptych of real work (Dubai office, Saudi hotel, residence), then every project as plates
+   COLOUR white ground, near-black ink, warm stone panels, one brass accent for marks that matter
+   TYPE Cormorant Garamond for names and titles, Manrope for everything read or clicked
+   LAYOUT laptop: title row, triptych full width, index grid, projects as wide plates; phone: one column, triptych becomes a swipe strip */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141312);--ink:light-dark(#191816,#ece8e1);--mute:light-dark(#6b665e,#a59f95);--stone:light-dark(#efebe5,#1f1d1a);--line:light-dark(#dcd6cc,#34302b);--brass:light-dark(#8a6a35,#c9a76a);--deep:light-dark(#22201c,#0d0c0b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:-.01em;line-height:1.05;margin:0;text-wrap:balance}
+.wrap{max-width:1320px;margin:0 auto;padding-inline:max(4vw,16px)}
+.band{padding-block:clamp(40px,6vw,96px)}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;min-height:62px;flex-wrap:wrap}
+.brand{font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:600;text-decoration:none;margin-right:auto;white-space:nowrap}
+.nav a.l{text-decoration:none;font-size:14px;font-weight:500;color:var(--mute)}
+.nav a.l:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:14px;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.hero{padding-block:clamp(28px,3.5vw,48px) clamp(20px,2.5vw,32px);display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end}
+.hero h1{font-size:clamp(34px,4vw,56px)}
+.hero p{margin:0 0 6px;font-size:17px;color:var(--mute);max-width:46ch}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.tri{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:6px;height:clamp(300px,52vh,560px)}
+.tri figure{margin:0;position:relative;overflow:hidden;background:var(--stone)}
+.tri img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.tri figure:hover img{transform:scale(1.03)}
+.tri figcaption{position:absolute;left:0;bottom:0;padding:10px 14px;background:var(--bg);font-size:13px;font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.facts div{padding:22px 18px 22px 0}
+.facts b{display:block;font-family:"Cormorant Garamond",serif;font-size:clamp(28px,3vw,40px);font-weight:600;line-height:1}
+.facts span{font-size:14px;color:var(--mute)}
+.sechead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.sechead h2{font-size:clamp(34px,4vw,52px)}
+.sechead p{margin:0;color:var(--mute);max-width:52ch}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 14px Manrope,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 22px}
+.card{text-decoration:none;display:block}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:var(--stone)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.card:hover img{transform:scale(1.04)}
+.card h3{font-size:26px;margin-top:14px}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute);margin-top:6px}
+.tag{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--stone);color:var(--ink);white-space:nowrap}
+.tag.b{background:var(--brass);color:var(--bg)}
+.proj{border-top:1px solid var(--line)}
+.ptop{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);margin-bottom:28px}
+.ptop h2{font-size:clamp(36px,4.4vw,60px)}
+.ptop .num{font-size:14px;font-weight:600;color:var(--brass);margin-bottom:10px}
+.ptop p{margin:0 0 14px;max-width:60ch}
+dl.spec{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 20px;margin:0;font-size:14px;align-self:start;border-top:1px solid var(--line);padding-top:14px}
+dl.spec dt{color:var(--mute)}
+dl.spec dd{margin:0;font-weight:500}
+.plate{margin:0 0 8px;cursor:zoom-in;background:var(--stone)}
+.plate img{width:100%;height:auto}
+.row{display:flex;gap:8px;margin-bottom:8px}
+.row .plate{margin:0}
+.sub{font-family:"Cormorant Garamond",serif;font-size:28px;margin:36px 0 6px}
+.subp{color:var(--mute);margin:0 0 16px;max-width:62ch}
+.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.plans.p3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.wides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.wides.w1 figure,.wides.w3 figure:first-child{grid-column:1/-1}
+.wides figure{margin:0;background:#fff;border:1px solid var(--line);cursor:zoom-in}
+.wides img{width:100%;height:auto}
+.wides figcaption{font-size:13px;font-weight:600;padding:8px 10px;color:#191816;border-top:1px solid #e5e0d7}
+.plans figure{margin:0;background:#fff;border:1px solid var(--line);cursor:zoom-in}
+.plans img{width:100%;height:auto}
+.plans figcaption{font-size:13px;font-weight:600;padding:8px 10px;color:#191816;border-top:1px solid #e5e0d7}
+.dark{background:var(--deep);color:#ece8e1}
+.dark .sechead p,.dark .mute{color:#a59f95}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid #3a3631}
+.svc div{padding:26px 26px 30px 0;border-bottom:1px solid #3a3631}
+.svc h3{font-size:26px;margin-bottom:8px;color:#fff}
+.svc p{margin:0;color:#c9c3b9;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:44px}
+.steps div{border-top:2px solid #c9a76a;padding-top:14px}
+.steps b{display:block;font-size:15px;color:#fff;margin-bottom:4px}
+.steps span{font-size:14px;color:#a59f95}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px)}
+.about h2{font-size:clamp(34px,4vw,52px);margin-bottom:18px}
+.cv{display:grid;gap:0;border-top:1px solid var(--line)}
+.cv div{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.cv b{font-weight:600}
+.cv span{color:var(--mute);font-size:14px;white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.contact{background:var(--stone)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:start}
+.contact h2{font-size:clamp(40px,5vw,68px)}
+.clist{display:grid;gap:10px}
+.clist a,.clist div{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;padding:0 20px;background:var(--bg);text-decoration:none;font-weight:600;border:1px solid var(--line)}
+.clist small{font-weight:500;color:var(--mute);font-size:14px}
+.fill{border-style:dashed!important;color:var(--brass)}
+footer{padding-block:28px;font-size:13px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+dialog{border:0;padding:0;max-width:96vw;max-height:94vh;background:transparent}
+dialog::backdrop{background:rgba(10,9,8,.92)}
+dialog img{max-width:94vw;max-height:84vh;width:auto;height:auto;margin:0 auto}
+.lbbar{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#ece8e1;padding-top:10px;font-size:14px}
+.lbbar button{min-width:44px;min-height:44px;border-radius:999px;border:1px solid #6b665e;background:transparent;color:#fff;font:600 14px Manrope,sans-serif;cursor:pointer;padding:0 14px}
+.hide{display:none!important}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(3,minmax(0,1fr))}.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hero,.ptop,.about,.cgrid{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.nav a.l{display:none}
+.tri{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;height:62vw;min-height:240px}.tri figure{flex:0 0 86%;scroll-snap-align:start}}
+@media(max-width:600px){.wides{grid-template-columns:minmax(0,1fr)}.plans.p3{grid-template-columns:minmax(0,1fr)}.grid,.svc{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.row{flex-direction:column}.row .plate{flex:none!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top">Abdurrab Ansari</a>
+<a class="l" href="#work">Work</a><a class="l" href="#services">Services</a><a class="l" href="#about">About</a>
+<a class="btn" href="#contact">Start a project</a>
+</div></header>
+
+<main id="top">
+<section class="wrap hero">
+<div>
+<h1>Interior design and technical drawings for offices, homes and hospitality across the UAE and GCC</h1>
+<div class="ctas"><a class="btn" href="#work">See the projects</a><a class="btn ghost" href="#services">How I work with studios</a></div>
+</div>
+<p>I am an architect and interior designer. I take a space from first layout to 3D visualisation and full working drawings, for clients and for design studios that need a reliable extra team. Based in India, working in UAE hours.</p>
+</section>
+
+<section class="wrap">
+<div class="tri">
+<figure><img src="img/foodworks_01.jpg" alt="Reception of an F&amp;B head office in Dubai with an orange glass desk"><figcaption>Head office, Dubai</figcaption></figure>
+<figure><img src="img/suhi_01.jpg" alt="Hotel restaurant lounge in Saudi Arabia with jali screens and chandeliers"><figcaption>Hotel restaurant, Saudi Arabia</figcaption></figure>
+<figure><img src="img/hyd3bhk_01.jpg" alt="Living room of a 3 bedroom apartment"><figcaption>Apartment, Hyderabad</figcaption></figure>
+</div>
+<div class="facts">
+<div><b id="nProj">11</b><span>projects in this portfolio</span></div>
+<div><b>3</b><span>countries: UAE, Saudi Arabia, India</span></div>
+<div><b>4</b><span>sectors: office, residential, hospitality, retail</span></div>
+<div><b>2</b><span>projects built on site, shown with photos</span></div>
+</div>
+</section>
+
+<section class="wrap band" id="work">
+<div class="sechead"><h2>Selected work</h2>
+<div class="filters" role="group" aria-label="Filter projects">
+<button type="button" data-f="all" aria-pressed="true">All</button>
+<button type="button" data-f="Office" aria-pressed="false">Office</button>
+<button type="button" data-f="Residential" aria-pressed="false">Residential</button>
+<button type="button" data-f="Hospitality" aria-pressed="false">Hospitality</button>
+<button type="button" data-f="Retail" aria-pressed="false">Retail</button>
+</div></div>
+<div class="grid" id="grid"></div>
+</section>
+
+<div id="projects"></div>
+
+<section class="dark band" id="services">
+<div class="wrap">
+<div class="sechead"><h2 style="color:#fff">Services for studios, contractors and owners</h2>
+<p>Hire me for one stage or the whole job. I can work under your studio name and title block, with an NDA, so your client sees one team.</p></div>
+<div class="svc">
+<div><h3>Concept and space planning</h3><p>Brief study, zoning, furniture layouts, mood boards and material palettes.</p></div>
+<div><h3>3D visualisation</h3><p>Client-ready interior views with real materials and light, from your CAD or sketch.</p></div>
+<div><h3>Working drawings</h3><p>Floor, furniture, flooring, ceiling (RCP), electrical and switch board details, joinery and module drawings.</p></div>
+<div><h3>Services coordination layouts</h3><p>HVAC, lighting, power, CCTV, Wi-Fi and fire fighting layouts coordinated with the interior plan.</p></div>
+<div><h3>Fit-out support</h3><p>Drawing revisions during site work, material schedules and quick answers to site queries.</p></div>
+<div><h3>White-label work</h3><p>Drawings and 3D delivered on your template, in DWG, SKP, PDF and JPG.</p></div>
+</div>
+<div class="steps">
+<div><b>1. Brief</b><span>Call in UAE hours, share plans and references.</span></div>
+<div><b>2. Layout</b><span>Two layout options with furniture.</span></div>
+<div><b>3. Concept and 3D</b><span>Mood board, then views of key spaces.</span></div>
+<div><b>4. Drawings</b><span>Full working set for site and joinery.</span></div>
+<div><b>5. Site support</b><span>Revisions and answers during execution.</span></div>
+</div>
+</div>
+</section>
+
+<section class="wrap band" id="about">
+<div class="about">
+<div>
+<h2>About my work</h2>
+<p>I am an architect and interior designer working on offices, homes, hospitality and retail spaces for clients in the UAE, Saudi Arabia and India. I take a project from the first layout to 3D views and a full working drawing set, and I stay with it through site execution.</p>
+<p>A render sells the idea, but the drawing set is what gets it built, so I give both the same care. Studios and contractors use me as a reliable extra team that delivers on time, in their format and in UAE working hours.</p>
+<div class="tools"><span class="tag">AutoCAD</span><span class="tag">SketchUp</span><span class="tag">Photoshop</span><span class="tag">Rhino</span><span class="tag">AI-assisted visualisation</span><span class="tag">English, Hindi, Urdu</span></div>
+</div>
+<div class="cv">
+<div><b>Corporate offices</b><span>Dubai, Hyderabad</span></div>
+<div><b>Hotel lobby and restaurants</b><span>Saudi Arabia, Goa</span></div>
+<div><b>Apartments and bedroom suites</b><span>Hyderabad, Mumbai</span></div>
+<div><b>Retail, boutique and mall interiors</b><span>India</span></div>
+<div><b>Built and handed over on site</b><span>Hyderabad, Mumbai</span></div>
+</div>
+</div>
+</section>
+
+<section class="contact band" id="contact">
+<div class="wrap cgrid">
+<div><h2>Have a space to design or a drawing set to finish?</h2>
+<p class="mute" style="color:var(--mute);max-width:46ch">Send the plan and a few lines about the project. I reply within one working day with a scope, a timeline and a fixed fee.</p></div>
+<div class="clist">
+<a href="https://wa.me/919151131415" rel="noopener">WhatsApp <small>+91 91511 31415</small></a>
+<a href="mailto:abdurrab7722@gmail.com">Email <small>abdurrab7722@gmail.com</small></a>
+</div>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><span>Abdurrab Ansari, Architect and Interior Designer</span><span>Some renders were produced with AI-assisted visualisation from the design model.</span></div></footer>
+
+<dialog id="lb" aria-label="Image viewer"><img id="lbimg" alt=""><div class="lbbar"><button type="button" id="lbp" aria-label="Previous image">Prev</button><span id="lbc"></span><button type="button" id="lbn" aria-label="Next image">Next</button><button type="button" id="lbx">Close</button></div></dialog>
+
+<script>window.DIMS={"disrupt":[[1664,1248],[1280,725],[1800,1020],[1280,681],[1664,1248],[1632,1280],[1280,725],[1600,1312]],"foodworks":[[1800,1800],[1800,1440],[1800,874],[1800,1012],[1800,1694],[1800,1626],[1800,1800]],"suhi":[[1712,919],[1778,884],[1666,944],[1639,959],[1672,941]],"hyd3bhk":[[1343,750],[1800,1005],[1800,1005],[1800,1005],[1800,1344],[1800,1005],[1800,1005],[1536,1024],[1800,1344],[1800,1344]],"hydbuilt":[[1200,1600],[1200,1600],[1200,1600],[1200,1600]],"bridal":[[1448,1086],[1448,1086],[1448,1086],[1448,1086],[1402,1122],[1402,1122]],"lotus":[[1800,942],[1800,933],[1800,942],[863,1061]],"atrium":[[1800,896],[1800,896],[1800,1013],[1800,896]],"cafe":[[1600,901],[1600,903],[1600,900],[1264,942]],"mumbai":[[752,862],[652,1150],[713,1150],[643,1150]],"residences":[[1280,960],[1264,720],[1280,960],[1280,960],[1158,869],[1280,960],[1440,960],[1440,960],[1158,869],[1440,960]],"khoff":[[1338,753],[1338,753],[1338,753],[1108,753]],"kh2bhk":[[1338,753],[1337,753],[735,753],[1030,683]]}</script>
+<script>
+{
+const P=[
+{id:"food-works",slug:"foodworks",n:7,dims:[[1,1],[1.25,1],[2.06,1],[1.78,1],[1.06,1],[1.11,1],[1,1]],t:"F&B Group Head Office",loc:"Dubai, UAE",sec:"Office",st:"Design",yr:"2026",
+ sc:"Reception, open office, focus pods, board room, CEO office, social hub",
+ d:"Head office for a food and beverage group. The brand's orange runs through the reception desk, pods and lounge, set against calm oak, stone and soft fabric so the office feels warm and not loud. Glass fronted cabins keep daylight moving deep into the floor.",
+ cap:["Reception with back-lit orange glass desk","Social hub with the company values on a lime plaster wall","Focus pods and phone booths","Board room for 14","CEO office","Corridor with glass cabins and a graphic wall","Manager cabin"]},
+{id:"disrupt",slug:"disrupt",n:8,t:"Disrupt Office",loc:"Dubai, UAE",sec:"Office",st:"Design",yr:"2026",
+ sc:"Café, reception, lounges, open office, board room, meeting rooms",
+ d:"A tech office planned around a café with tiered seating that doubles as a town hall space. Navy and burnt orange give each zone its own character, while timber slats, acoustic ceilings and carpet zoning keep the large floor quiet and easy to read.",
+ cap:["Café and town hall steps","Reception","Breakout lounge","Open office","Board room with acoustic baffles","Games lounge","Meeting room with city view","Small meeting room"]},
+{id:"skyline-office",slug:"khoff",n:4,t:"Skyline Office",loc:"Hyderabad, India",sec:"Office",st:"Design",yr:"2026",
+ sc:"Reception, open office, manager cabin, meeting room, washroom",
+ d:"A compact office of about 90 square metres planned for a small team. A curved maroon reception desk against dark marble greets visitors, and planter-topped storage splits the open office into calm work zones. Black framed glass keeps the meeting room and cabin connected to daylight.",
+ cap:["Reception with curved fluted desk","Open office with planter storage","Meeting room behind black framed glass","Manager cabin with marble desk"]},
+{id:"hotel-restaurant",slug:"suhi",n:5,t:"Hotel Lobby and Restaurant",loc:"Saudi Arabia",sec:"Hospitality",st:"Design",yr:"2026",
+ sc:"Lobby lounge, reception, restaurant, buffet, private seating",
+ d:"A hotel ground floor in a contemporary Arabian style. Carved timber jali screens and arches divide the lounge and restaurant without closing them off, and warm cove lighting, crystal chandeliers and rich carpets give the space a welcoming, generous feel suited to family dining.",
+ cap:["Lounge under timber arches","Reception with carpet feature wall","Restaurant and buffet","Majlis style seating along the wall","Lounge with jali partition"]},
+{id:"hyderabad-residence",slug:"hyd3bhk",n:10,t:"3 Bedroom Residence",loc:"Hyderabad, India",sec:"Residential",st:"Designed and built",yr:"2026",
+ sc:"Full home interior, 3D views, site execution",
+ d:"A complete family apartment, from layout to handover. A fluted timber ceiling over the dining table ties the open living and dining space together, and each bedroom has its own palette. This project shows the full chain from 3D views to photos of the finished home.",
+ cap:["Living room with sculpted wall panels","Dining under a fluted timber ceiling","Living room","TV wall in marble and slatted timber","Dining","Kitchen","Bedroom with study desk and window seat","Master bedroom window seat","Parents room","Kids room with space mural"],
+ built:"hydbuilt",nb:4},
+{id:"hyderabad-2bhk",slug:"kh2bhk",n:4,t:"2 Bedroom Apartment",loc:"Hyderabad, India",sec:"Residential",st:"Design",yr:"2025",
+ sc:"Living, kitchen, bedrooms, full furniture layout",
+ d:"A warm loft style apartment for a young family. An exposed brick wall anchors the living room, the kitchen pairs matte black cabinets with grey brick and oak shelves, and the bedroom softens the palette with blush walls and rattan.",
+ cap:["Living room with exposed brick wall","Bedroom with rattan bed and oak handled wardrobe","Kitchen in matte black and grey brick","Living room TV wall with oak sideboard"]},
+{id:"residences",slug:"residences",n:10,t:"Bedroom and Living Collection",loc:"India",sec:"Residential",st:"Design",yr:"2026",
+ sc:"Master bedrooms, living and dining rooms",
+ d:"A set of bedrooms and living rooms for apartment clients. The aim in each room is one strong feature wall, layered ceiling light and storage built into the joinery, so the rooms feel hotel-like but stay practical for daily life.",
+ cap:["Bedroom with media wall","Living room with geometric wall panels","Dining room","Master bedroom in herringbone walnut","Study wall in black marble","Bedroom with full height wardrobes","Bedroom with upholstered wall","Bedroom with blue wardrobe","Bedroom with black marble headboard wall","Bedroom with marble art panel"]},
+{id:"mumbai-residence",slug:"mumbai",n:4,t:"Kitchens and Wardrobes",loc:"Mumbai, India",sec:"Residential",st:"Built",yr:"2024",
+ sc:"Modular kitchens, tall units, wardrobes, site execution",
+ d:"Photos from site after execution. Handle-less lacquer shutters, profile lighting under the wall units and fittings planned to the millimetre in the drawings. These are real photos, not renders.",
+ cap:["Kitchen in blue lacquer with granite counters","Handle-less kitchen with profile light","Kitchen with glass wall units","Wardrobe passage to the balcony"]},
+{id:"lotus-restaurant",slug:"lotus",n:4,t:"Lotus Restaurant",loc:"Goa, India",sec:"Hospitality",st:"Design",yr:"2026",
+ sc:"Dining hall, bar, water feature, ceiling design",
+ d:"A garden restaurant built around a lotus pond. A sculpted fabric ceiling with woven pendants softens the hall, and a hand-painted jungle mural wraps the walls so guests feel they are dining outdoors.",
+ cap:["Dining around the lotus pond","Evening view to the bar","Bar and mural wall","Pond detail"]},
+{id:"mall-atrium",slug:"atrium",n:4,t:"Mall Atrium and Lounge",loc:"India",sec:"Retail",st:"Design",yr:"2026",
+ sc:"Atrium, skylight, lounges, planting",
+ d:"A circular atrium under a glass dome with a full-size tree at its centre. Curved balustrades, timber slats and planters turn a transit space into a place people stop and sit.",
+ cap:["Atrium under the glass dome","Tree court","Lounge with ring lights","Upper level lounge"]},
+{id:"bridal-boutique",slug:"bridal",n:6,t:"Bridal Boutique",loc:"India",sec:"Retail",st:"Design",yr:"2026",
+ sc:"Display, trial rooms, client lounge, reception",
+ d:"A bridal store in blush and champagne. Curved shelving, arched mirrors and soft cove light flatter the garments, and the client lounge gives families a calm place to sit during fittings.",
+ cap:["Accessories wall","Bridal display","Gallery","Client lounge","Reception and lounge","Trial room"]},
+{id:"cafe-store",slug:"cafe",n:4,t:"Café and Textile Store",loc:"India",sec:"Retail",st:"Design",yr:"2026",
+ sc:"Café counter, seating, fabric display",
+ d:"A café and fabric store that share one floor. Arched panels in printed textile link the two uses, with a timber ceiling and green banquettes for the café and a clean white backdrop for the fabric wall.",
+ cap:["Café and store","Café counter","Seating with textile arches","Fabric display wall"]}
+];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const img=(slug,i)=>`img/${slug}_${String(i).padStart(2,"0")}.jpg`;
+const dims=window.DIMS||{};
+const ar=(slug,i)=>{const d=dims[slug]&&dims[slug][i-1];return d?d[0]/d[1]:1.5};
+$("#nProj").textContent=P.length;
+$("#grid").innerHTML=P.map(p=>`<a class="card" href="#${p.id}" data-sec="${p.sec}"><div class="ph"><img loading="lazy" src="${img(p.slug,1)}" alt="${esc(p.t)}"></div><h3>${esc(p.t)}</h3><div class="meta"><span>${esc(p.loc)}</span><span>${esc(p.sec)}</span><span class="tag${p.st.includes("uilt")?" b":""}">${esc(p.st)}</span></div></a>`).join("");
+const fig=(slug,i,cap,flex)=>`<figure class="plate" ${flex?`style="flex:${flex}"`:""}><img loading="lazy" src="${img(slug,i)}" alt="${esc(cap||"")}" data-g="${slug}" data-c="${esc(cap||"")}"></figure>`;
+function plates(slug,n,caps,start){
+  let h=fig(slug,start,caps[start-1]);let i=start+1;let k=0;
+  while(i<=n){
+    if(k%2===1&&ar(slug,i)>1.6){h+=fig(slug,i,caps[i-1]);i++;k++;continue}
+    if(i+1<=n){h+=`<div class="row">${fig(slug,i,caps[i-1],ar(slug,i))}${fig(slug,i+1,caps[i],ar(slug,i+1))}</div>`;i+=2}
+    else{h+=fig(slug,i,caps[i-1]);i++}
+    k++;
+  }
+  return h;
+}
+$("#projects").innerHTML=P.map((p,x)=>{
+  let h=`<section class="proj band" id="${p.id}" data-sec="${p.sec}"><div class="wrap"><div class="ptop"><div><div class="num">Project ${x+1} of ${P.length}</div><h2>${esc(p.t)}</h2></div><div><p>${esc(p.d)}</p><dl class="spec"><dt>Location</dt><dd>${esc(p.loc)}</dd><dt>Sector</dt><dd>${esc(p.sec)}</dd><dt>Scope</dt><dd>${esc(p.sc)}</dd><dt>Status</dt><dd>${esc(p.st)}</dd><dt>Year</dt><dd>${esc(p.yr)}</dd></dl></div></div>`;
+  h+=plates(p.slug,p.n,p.cap,1);
+  if(p.built){
+    h+=`<h3 class="sub">From design to site</h3><p class="subp">Photos of the finished apartment after execution, taken on handover.</p><div class="row">${[1,2,3,4].map(i=>fig(p.built,i,"Finished apartment, site photo",0.75)).join("")}</div>`;
+  }
+  if(p.plans||p.wide){
+    const fg=q=>`<figure><img loading="lazy" src="img/${q[0]}.png" alt="${esc(q[1])}" data-g="plans" data-c="${esc(q[1])}"><figcaption>${esc(q[1])}</figcaption></figure>`;
+    h+=`<h3 class="sub">Drawings</h3><p class="subp">From the project CAD set. Click any sheet to enlarge.</p>`;
+    if(p.plans) h+=`<div class="plans p${p.plans.length}">${p.plans.map(fg).join("")}</div>`;
+    if(p.wide) h+=`<div class="wides w${p.wide.length}">${p.wide.map(fg).join("")}</div>`;
+  }
+  return h+`</div></section>`;
+}).join("");
+/* filters */
+const btns=[...document.querySelectorAll(".filters button")];
+btns.forEach(b=>b.addEventListener("click",()=>{
+  const f=b.dataset.f;btns.forEach(o=>o.setAttribute("aria-pressed",o===b?"true":"false"));
+  document.querySelectorAll("[data-sec]").forEach(el=>el.classList.toggle("hide",f!=="all"&&el.dataset.sec!==f));
+}));
+/* lightbox */
+const lb=$("#lb"),li=$("#lbimg"),lc=$("#lbc");let set=[],pos=0;
+function show(){const im=set[pos];li.src=im.src;li.alt=im.alt;lc.textContent=(im.dataset.c||"")+"  ("+(pos+1)+" of "+set.length+")"}
+document.addEventListener("click",e=>{const t=e.target;if(t.tagName==="IMG"&&t.dataset.g){set=[...document.querySelectorAll(`img[data-g="${t.dataset.g}"]`)];pos=set.indexOf(t);show();try{lb.showModal()}catch(err){lb.setAttribute("open","")}}});
+$("#lbn").onclick=()=>{pos=(pos+1)%set.length;show()};
+$("#lbp").onclick=()=>{pos=(pos-1+set.length)%set.length;show()};
+$("#lbx").onclick=()=>lb.close();
+lb.addEventListener("click",e=>{if(e.target===lb)lb.close()});
+document.addEventListener("keydown",e=>{if(!lb.open)return;if(e.key==="ArrowRight")$("#lbn").click();if(e.key==="ArrowLeft")$("#lbp").click()});
+}
+</script>
+</body>
+</html>
